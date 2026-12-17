@@ -4,11 +4,15 @@ This ReShade effect turns single-player games into ASCII art. Each cell takes it
 
 ![ASCII shader running in Hollow Knight: Silksong](docs/media/silksong_ascii.png)
 
-![ASCII shader running in the Persona 3 Reload intro](docs/media/p3r_intro_ascii.gif)
-
 [Watch the full demo video (Persona 3 Reload intro)](https://youtu.be/IyDoVfipHFo)
 
 **Tested in:** Hollow Knight: Silksong and Persona 3 Reload
+
+## Tips
+
+- Start with **Cell Size** set to 4, the value used in the demo video. Adjust it to fit your resolution.
+- Cell size does not scale well across resolutions. The look changes a lot between 1080p, 1440p and ultrawide, so expect to tune it for your screen.
+- I captured the screenshot and demo video at my own screen size and resolution, so other setups will look different.
 
 ## Installation
 
