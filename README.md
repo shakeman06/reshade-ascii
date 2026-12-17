@@ -2,7 +2,13 @@
 
 This ReShade effect turns single-player games into ASCII art. Each cell takes its color and brightness from the center of the cell. By default, the effect draws colored characters on black.
 
-**Untested in ReShade.** The shader has been reviewed by hand but has yet to be compiled or run in a game.
+![ASCII shader running in Hollow Knight: Silksong](docs/media/silksong_ascii.png)
+
+![ASCII shader running in the Persona 3 Reload intro](docs/media/p3r_intro_ascii.gif)
+
+[Watch the full demo video (Persona 3 Reload intro)](https://youtu.be/IyDoVfipHFo)
+
+**Tested in:** Hollow Knight: Silksong and Persona 3 Reload
 
 ## Installation
 
